@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "vn.edu.vlsc.lab7.app-mergeDebugResources-36:/values-w600dp-land-v13/values-w600dp-land-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\US\\.gradle\\caches\\9.3.0\\transforms\\47c9c09bc528fe51740dbf0899d4b745\\workspace\\transformed\\material-1.12.0\\res\\values-w600dp-land-v13\\values-w600dp-land-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "54",
+                        "endOffsets": "105"
+                    }
+                }
+            ]
+        }
+    ]
+}

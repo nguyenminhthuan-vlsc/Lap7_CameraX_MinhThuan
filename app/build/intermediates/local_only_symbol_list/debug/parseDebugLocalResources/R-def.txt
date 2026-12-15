@@ -1,0 +1,20 @@
+R_DEF: Internal format may change without notice
+local
+id btnCapture
+id btnSwitchCamera
+id imgThumbnail
+id previewView
+layout activity_main
+string app_name
+string btn_capture
+string btn_switch_camera
+string cd_preview
+string cd_thumbnail
+string msg_camera_not_ready
+string msg_camera_start_failed
+string msg_capture_failed
+string msg_capture_success
+string msg_decode_failed
+string msg_permission_denied
+string msg_switch_failed
+style Theme.Lab7
