@@ -3,7 +3,7 @@
 - **Sinh viên:** Nguyen Minh Thuan
 - **Mã số sinh viên (MSSV):** 2500114700
 
-## 📌 Tổng quan ứng dụng
+##  Tổng quan ứng dụng
 Lab 7 xây dựng ứng dụng Android sử dụng **Jetpack CameraX** và cơ chế **Runtime Permissions**, bao gồm các tính năng:
 1. **Xin quyền Camera động an toàn:** Sử dụng `ActivityResultContracts.RequestPermission()` để xin quyền `CAMERA` trước khi mở camera. Xử lý trường hợp người dùng từ chối quyền hiển thị thông báo hướng dẫn.
 2. **Hiển thị Camera Preview thời gian thực:** Sử dụng `ProcessCameraProvider` kết hợp `Preview` Use Case và `PreviewView`.
@@ -13,7 +13,7 @@ Lab 7 xây dựng ứng dụng Android sử dụng **Jetpack CameraX** và cơ c
 
 ---
 
-## 📸 Hướng dẫn chụp ảnh màn hình nộp bài (Screenshots Checklist)
+##  Hướng dẫn chụp ảnh màn hình nộp bài (Screenshots Checklist)
 
 Để hoàn thiện README nộp bài, bạn hãy chụp **3 ảnh màn hình** thực tế khi chạy app (lưu vào thư mục `screenshots/` hoặc cùng cấp với README) với nội dung sau:
 
